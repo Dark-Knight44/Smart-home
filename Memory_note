@@ -1,0 +1,23 @@
+LittleFS web interface for ESP32 relay control
+
+Changes made:
+1. Updated platformio.ini - added `build_filesystem = true` and `upload_filesystem = true` to enable LittleFS
+2. Updated src/main.cpp - replaced in-memory HTML with LittleFS file system mounting and streaming from /index.html
+3. Created data/index.html - good-looking web interface with:
+   - Professional color scheme (primary blue, success green, danger red)
+   - Responsive design works on mobile and desktop
+   - Status indicator showing connection state
+   - Two prominent buttons: ON (green) and OFF (red)
+   - Hover animations and focus-visible states for accessibility
+   - Online/offline detection
+   - Smooth transitions and shadow effects
+
+To build and upload:
+1. Connect ESP32 to computer
+2. Run: `pio run && pio run -t upload`
+3. After upload, open Serial Monitor at 115200 baud
+4. The ESP32 will create hotspot "ESP32_AP" with password "123456789"
+5. IP address will be printed (e.g., 192.168.4.1)
+6. Connect to the hotspot and open that IP in a browser
+
+Relay on pin 32: HIGH = ON, LOW = OFF (swap if using active-low module)

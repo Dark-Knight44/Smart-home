@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ESP32 Lights</string>
+    <string name="widget_name">ESP32 Light Toggle</string>
+    <string name="widget_description">Quickly turn ESP32 relay lights ON or OFF</string>
+
+    <string name="title_app">Relay Control</string>
+    <string name="subtitle_app">ESP32 Wi-Fi + Internet simultaneously</string>
+
+    <string name="esp_connected">ESP32 Ready</string>
+    <string name="esp_connecting">Connecting…</string>
+    <string name="esp_disconnected">ESP32 Offline</string>
+
+    <string name="internet_mobile">Internet: Mobile Data</string>
+    <string name="internet_wifi">Internet: Wi-Fi</string>
+    <string name="internet_other">Internet: Online</string>
+    <string name="internet_none">Internet: Off</string>
+
+    <string name="light_on">ON</string>
+    <string name="light_off">OFF</string>
+    <string name="light_unknown">—</string>
+
+    <string name="detail_on">Light is turned ON</string>
+    <string name="detail_off">Light is turned OFF</string>
+    <string name="detail_unknown">Connect to read live relay state</string>
+
+    <string name="btn_turn_on">Turn ON</string>
+    <string name="btn_turn_off">Turn OFF</string>
+    <string name="btn_connect">Connect to ESP32</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_open_wifi_settings">Open Wi-Fi Settings</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_refresh">Refresh</string>
+
+    <string name="info_ssid_label">AP NAME</string>
+    <string name="info_ip_label">IP</string>
+    <string name="info_pin_label">GPIO</string>
+    <string name="info_pin_value">32</string>
+
+    <string name="tip_dual_network">Tip: Keep Mobile Data ON. This app routes only ESP32 commands over Wi-Fi so your internet keeps working normally.</string>
+
+    <string name="settings_title">ESP32 Settings</string>
+    <string name="settings_subtitle">Defaults match your existing firmware</string>
+    <string name="hint_ssid">Wi-Fi SSID</string>
+    <string name="hint_password">Wi-Fi Password</string>
+    <string name="hint_ip">ESP32 IP Address</string>
+    <string name="hint_port">HTTP Port</string>
+    <string name="hint_poll">Refresh interval (seconds)</string>
+    <string name="label_active_low">Active-Low Relay Module</string>
+    <string name="desc_active_low">Enable if your light turns ON when GPIO 32 is LOW</string>
+    <string name="label_auto_connect">Auto-detect on Launch</string>
+    <string name="desc_auto_connect">Automatically bind if already connected to ESP32 Wi-Fi</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset_defaults">Reset Defaults</string>
+    <string name="settings_saved">Settings saved</string>
+</resources>

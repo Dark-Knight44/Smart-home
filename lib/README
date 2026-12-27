@@ -1,0 +1,27 @@
+# ESP32 Lights — Libraries
+
+This directory contains any third‑party or project‑specific Arduino libraries
+required by the ESP32 firmware.
+
+## Contents
+
+Currently the `lib/` directory is managed by PlatformIO and may contain:
+- `ESP32` core libraries
+- `LittleFS` filesystem support
+- Any custom utility headers used by `src/main.cpp`
+
+## Adding a New Library
+
+1. Place the library folder inside `lib/`.
+2. Add an `lib_deps` entry in `platformio.ini` if not auto‑detected:
+   ```ini
+   lib_deps =
+       user/library_name
+   ```
+3. Re‑run `pio run` to compile with the new dependency.
+
+## Conventions
+
+- Keep library versions pinned when possible for reproducible builds.
+- If a library provides its own examples, leave them out of this repo — reference
+  the library's own documentation instead.

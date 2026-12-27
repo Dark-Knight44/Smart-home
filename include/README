@@ -1,0 +1,22 @@
+# ESP32 Lights — Header Documentation
+
+This directory contains header-level documentation for the ESP32 Lights project.
+
+## Purpose
+
+Header files in `include/` provide declarations and macro definitions shared across
+project source files. Following C convention, header names end with `.h` and are
+included via `#include` rather than copied verbatim into every translation unit.
+
+## Files
+
+- **`README`** — This documentation. Describes the purpose of the directory and
+  conventions for using header files in this project.
+
+## Conventions
+
+- Use `#pragma once` or traditional include guards (`#ifndef ... #define ... #endif`).
+- Declare types, constants, and function prototypes needed by multiple `.cpp` files.
+- Keep hardware pin definitions, Wi‑Fi credentials, and HTTP endpoint strings in
+  `src/main.cpp` or `include/` depending on cross‑file usage.
+- Update `platformio.ini` when adding new build flags or library dependencies.

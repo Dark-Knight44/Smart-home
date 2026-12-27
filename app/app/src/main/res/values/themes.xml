@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ESP32LightControl" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_on</item>
+        <item name="colorOnPrimary">@color/accent_on_text</item>
+        <item name="colorSecondary">@color/status_internet</item>
+        <item name="colorError">@color/accent_off</item>
+        <item name="android:colorBackground">@color/bg_base</item>
+        <item name="colorSurface">@color/bg_card</item>
+        <item name="colorOnSurface">@color/fg_primary</item>
+        <item name="android:windowBackground">@color/bg_base</item>
+        <item name="android:statusBarColor">@color/bg_base</item>
+        <item name="android:navigationBarColor">@color/bg_base</item>
+    </style>
+
+    <style name="ThemeOverlay.ESP32Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/bg_card</item>
+        <item name="colorPrimary">@color/accent_on</item>
+        <item name="android:textColorPrimary">@color/fg_primary</item>
+        <item name="android:textColorSecondary">@color/fg_muted</item>
+    </style>
+</resources>

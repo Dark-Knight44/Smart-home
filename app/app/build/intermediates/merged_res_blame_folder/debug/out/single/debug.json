@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_ic_refresh.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_info_tile.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_info_tile.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_bulb_ring_off.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_bulb_ring_off.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/layout_dialog_settings.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/layout/dialog_settings.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_btn_off.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_btn_off.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/layout_widget_light_control.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/layout/widget_light_control.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_widget_btn_on.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_widget_btn_on.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_ic_settings.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/xml_network_security_config.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_card.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_pill.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_bulb_ring_on.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_bulb_ring_on.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_ic_power.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/ic_power.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/xml_light_widget_info.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/xml/light_widget_info.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_bulb_ring_unknown.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_bulb_ring_unknown.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_ic_wifi.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/ic_wifi.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_ic_light_bulb.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/ic_light_bulb.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_widget.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_widget.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_widget_btn_off.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_widget_btn_off.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_ic_globe.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/ic_globe.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_status_dot_online.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_status_dot_online.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_btn_on.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_btn_on.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/layout_activity_main.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_status_dot_pending.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_status_dot_pending.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.esp32.lightcontrol.app-merged_res-36:/drawable_bg_status_dot_offline.xml.flat",
+        "source": "com.esp32.lightcontrol.app-main-38:/drawable/bg_status_dot_offline.xml"
+    }
+]

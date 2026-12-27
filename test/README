@@ -1,0 +1,32 @@
+# ESP32 Lights — Unit Testing
+
+This directory is intended for PlatformIO Test Runner and project tests.
+
+## About Unit Testing
+
+Unit testing is a software testing method by which individual units of source code,
+sets of one or more MCU program modules together with associated control data,
+usage procedures, and operating procedures are tested to determine whether they are
+fit for use.
+
+Unit testing finds problems early in the development cycle.
+
+## PlatformIO Unit Testing
+
+- [PlatformIO Unit Testing Documentation](https://docs.platformio.org/en/latest/advanced/unit-testing/index.html)
+- Tests are typically placed in the `test/` directory or alongside source files.
+- Configure test frameworks in `platformio.ini` under the `[test]` section.
+
+## Running Tests
+
+```bash
+pio test    ; run all unit tests
+pio test -t unit ; run only unit tests
+```
+
+## Adding New Tests
+
+1. Create a new `.cpp` or `.py` file in the `test/` directory.
+2. Include the `unit_testing` toolkit or use GoogleTest/Unity as preferred.
+3. Add test functions following the project's testing conventions.
+4. Run `pio test` to verify new tests pass.
